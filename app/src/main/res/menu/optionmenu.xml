@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/add"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="추가"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/reset"
+        android:icon="@android:drawable/ic_menu_revert"
+        android:title="초기화"
+        app:showAsAction="always|withText" />
+
+    <item
+        android:id="@+id/about"
+        android:icon="@android:drawable/ic_dialog_info"
+        android:title="정보"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/exit"
+        android:title="종료"
+        app:showAsAction="never" />
+
+</menu>

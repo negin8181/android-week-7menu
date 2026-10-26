@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center|top"
+    tools:context=".MainActivity">
+
+   <androidx.appcompat.widget.Toolbar
+       android:id="@+id/toolbar"
+       android:layout_width="match_parent"
+       android:layout_height="?android:attr/actionBarSize"
+       android:background="#00ff00"
+       app:titleTextColor="#000000" />
+
+   <CheckBox
+       android:id="@+id/checkBox"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_gravity="center"
+       android:text="Status Bar 감추기"
+       android:padding="10dp" />
+
+   <ToggleButton
+       android:id="@+id/toggleButton"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:padding="20dp"
+       android:textOff="Toolbar 보이기"
+       android:textOn="Toolbar 감추기" />
+
+   <TextView
+       android:id="@+id/textView"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:padding="20dp"
+       android:text="TextView의 ContextMenu 예제&#10;(롱 클릭시 메뉴 나타남)-XML"
+       android:textColor="@color/black"
+       android:textSize="20sp" />
+
+   <Button
+       android:id="@+id/button"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_marginTop="10dp"
+       android:padding="20dp"
+       android:text="버튼(PopUp menu)" />
+
+   <EditText
+       android:id="@+id/editText"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:padding="20dp"
+       android:text="이것은 Option Menu 예제 입니다"
+       android:inputType="text" />
+
+   <ImageView
+       android:id="@+id/imageView"
+       android:layout_width="wrap_content"
+       android:layout_height="wrap_content"
+       android:layout_marginTop="60dp"
+       android:contentDescription="Picture"
+       android:src="@drawable/picture" />
+
+</LinearLayout>
